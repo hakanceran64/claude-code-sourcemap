@@ -46,3 +46,26 @@ restored-src/src/
 - 源码版权归 [Anthropic](https://www.anthropic.com) 所有
 - 本仓库仅用于技术研究与学习，请勿用于商业用途
 - 如有侵权，请联系删除
+
+## 📊 Kod İstatistikleri
+
+<!-- ceran-loc:start -->
+> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
+> Hariç: ceran-loc
+
+| Dosya | Kod | Yorum | Boş | Toplam |
+|---:|---:|---:|---:|---:|
+| 1.917 | **413.383** | 88.336 | 39.987 | 541.706 |
+
+| Uzantı | Kod | Yorum | Boş | Dosya | Pay |
+|---|---:|---:|---:|---:|---:|
+| `.ts` | 275.389 | 75.022 | 32.744 | 1.337 | %66 |
+| `.tsx` | 116.936 | 13.180 | 3.103 | 552 | %28 |
+| `.js` | 13.292 | 134 | 3.312 | 19 | %3 |
+| `.map` | 4.764 | 0 | 0 | 1 | %1 |
+| `.node` | 2.884 | 0 | 797 | 2 | %0 |
+| `.md` | 62 | 0 | 30 | 3 | %0 |
+| `.json` | 33 | 0 | 0 | 1 | %0 |
+| `.lock` | 21 | 0 | 0 | 1 | %0 |
+| `(uzantısız)` | 2 | 0 | 1 | 1 | %0 |
+<!-- ceran-loc:end -->
