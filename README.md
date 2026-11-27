@@ -50,12 +50,12 @@ restored-src/src/
 ## 📊 Kod İstatistikleri
 
 <!-- ceran-loc:start -->
-> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
+> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-11-27
 > Hariç: ceran-loc
 
 | Dosya | Kod | Yorum | Boş | Toplam |
 |---:|---:|---:|---:|---:|
-| 1.917 | **413.383** | 88.336 | 39.987 | 541.706 |
+| 1.917 | **413.400** | 88.338 | 39.991 | 541.729 |
 
 | Uzantı | Kod | Yorum | Boş | Dosya | Pay |
 |---|---:|---:|---:|---:|---:|
@@ -64,7 +64,7 @@ restored-src/src/
 | `.js` | 13.292 | 134 | 3.312 | 19 | %3 |
 | `.map` | 4.764 | 0 | 0 | 1 | %1 |
 | `.node` | 2.884 | 0 | 797 | 2 | %0 |
-| `.md` | 62 | 0 | 30 | 3 | %0 |
+| `.md` | 79 | 2 | 34 | 3 | %0 |
 | `.json` | 33 | 0 | 0 | 1 | %0 |
 | `.lock` | 21 | 0 | 0 | 1 | %0 |
 | `(uzantısız)` | 2 | 0 | 1 | 1 | %0 |
